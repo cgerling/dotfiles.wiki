@@ -1,6 +1,24 @@
-This theme configuration is a mix of the ANSI colors organization with Nord's structure, since I prefer using dark themes bright variants are not considered.
+The pallets schemes are inspired on the ANSI colors but differ in some ways:
+- the first eight colors are used as based (i.e. default background and foreground);
+- the last eight are using for accent colors, from those `color0` and `color1` serve as primary and secondary colors.
 
-## Colors
+## Color Scheme
+**`base0`**: 
+
+**`base1`**: 
+
+**`base2`**: 
+
+**`base3`**: 
+
+**`base4`**: 
+
+**`base5`**: 
+
+**`base6`**: 
+
+**`base7`**: 
+
 **`color0`**: 
 
 **`color1`**: 
@@ -17,40 +35,26 @@ This theme configuration is a mix of the ANSI colors organization with Nord's st
 
 **`color7`**: 
 
-**`color8`**: 
+## Themes
 
-**`color9`**: 
-
-**`color10`**: 
-
-**`color11`**: 
-
-**`color12`**: 
-
-**`color13`**: 
-
-**`color14`**: 
-
-**`color15`**: 
-
-
-## Nord
+### Nord
+Originally Nord has 7 "base" colors so I had to change one color to fit the scheme.
 
 ```yaml
-color0: #2E3440
-color1: #3B4252
-color2: #434C5E
-color3: #4C566A
-color4: #D8DEE9
-color5: #E5E9F0
-color6: #ECEFF4
-color7: #8FBCBB
-color8: #88C0D0
-color9: #81A1C1
-color10: #5E81AC
-color11: #BF616A
-color12: #D08770
-color13: #EBCB8B
-color14: #A3BE8C
-color15: #B48EAD
+base0:  '#2E3440'
+base1:  '#3B4252'
+base2:  '#434C5E'
+base3:  '#4C566A'
+base4:  '#CBD3E2'
+base5:  '#D8DEE9'
+base6:  '#E5E9F0'
+base7:  '#ECEFF4'
+color0: '#88C0D0'
+color1: '#81A1C1'
+color2: '#5E81AC'
+color3: '#BF616A'
+color4: '#D08770'
+color5: '#EBCB8B'
+color6: '#A3BE8C'
+color7: '#B48EAD'
 ```
