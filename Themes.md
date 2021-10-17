@@ -58,3 +58,23 @@ color5: '#EBCB8B'
 color6: '#A3BE8C'
 color7: '#B48EAD'
 ```
+
+### Oceanic Next
+```yaml
+base0:  '#1B2B34'
+base1:  '#343D46'
+base2:  '#4F5B66'
+base3:  '#65737E'
+base4:  '#A7ADBA'
+base5:  '#C0C5CE'
+base6:  '#CDD3DE'
+base7:  '#D8DEE9'
+color0: '#AB7967'
+color1: '#F99157'
+color2: '#99C794'
+color3: '#FAC863'
+color4: '#6699CC'
+color5: '#C594C5'
+color6: '#5FB3B3'
+color7: '#FFFFFF'
+```
