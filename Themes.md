@@ -1,6 +1,6 @@
 The pallets schemes are inspired on the ANSI colors but differ in some ways:
-- the first eight colors are used as based (i.e. default background and foreground);
-- the last eight are using for accent colors, from those `color0` and `color7` serve as primary and secondary colors, respectively
+- the first eight colors are composed of 4 shades of black (or the "dark" color) and 4 shades of white (or the "bright" color) and serve as a base for background and foreground;
+- the last eight are used for accent colors, from those `color0` and `color7` serve as primary and secondary colors, respectively
 
 ## Color Scheme
 **`base0`**: 
